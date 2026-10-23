@@ -1,0 +1,10 @@
+db/*
+!db/.gitkeep
+out/*
+!out/.gitkeep
+__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
+.env
